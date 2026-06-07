@@ -1,0 +1,29 @@
+body{
+
+    background: linear-gradient(to right,#74ebd5,#9face6);
+
+    min-height:100vh;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+.card{
+
+    border-radius:20px;
+
+}
+
+.btn{
+
+    border-radius:10px;
+
+    font-size:20px;
+
+}
+
+h1{
+
+    font-weight:bold;
+
+}
